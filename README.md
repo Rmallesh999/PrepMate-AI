@@ -70,7 +70,7 @@ cp .env.example .env
 #    then edit DATABASE_URL (and optionally the AI + auth variables)
 
 # 3. create the tables
-npx drizzle-kit push            # uses drizzle.config.json
+npx drizzle-kit push            # uses drizzle.config.ts
 #    or apply the Supabase-compatible SQL:
 #    psql "$DATABASE_URL" -f supabase/migrations/0001_init.sql
 
